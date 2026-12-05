@@ -19,16 +19,11 @@ Enter the bottle, nozzle, fill, fin and launch details. The simulator predicts a
 
 ## Quick start
 
-1. Download `index.html` (the simulator file).
-2. Open it in any modern browser.
+1. Download `index.html`index.js`style.css`
+2. Open index.html  in any modern browser.
 
-There is nothing to install. To host it, upload the file to GitHub Pages, Netlify or any static host.
+There is nothing to install. 
 
-```bash
-# optional: serve locally
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
 
 ## Inputs
 
