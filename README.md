@@ -4,7 +4,7 @@ A physics-based water rocket flight simulator that runs entirely in the browser.
 
 Enter the bottle, nozzle, fill, fin and launch details. The simulator predicts apogee, speed, thrust, stability and the rest of the flight, then plays it back on a canvas.
 
-> **Add a screenshot here:** `docs/screenshot.png`
+> **Add a screenshot here:** `docs/screenshot.PNG`
 
 ## Features
 
