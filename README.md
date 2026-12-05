@@ -3,8 +3,9 @@
 A physics-based water rocket flight simulator that runs entirely in the browser. It is a single HTML file with no build step and no dependencies. It is built around the 2.5 L PET soft-drink bottle sold in Nepal, flown nose-up with a nose cone and fins, but every dimension is editable.
 
 Enter the bottle, nozzle, fill, fin and launch details. The simulator predicts apogee, speed, thrust, stability and the rest of the flight, then plays it back on a canvas.
+<img width="942" height="475" alt="screenshot" src="https://github.com/user-attachments/assets/1d5b761b-d765-4861-b1fe-0f4aca2bbac3" />
 
-> **Add a screenshot here:** `docs/screenshot.PNG`
+
 
 ## Features
 
