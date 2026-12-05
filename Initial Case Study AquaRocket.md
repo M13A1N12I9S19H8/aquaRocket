@@ -1,6 +1,6 @@
 # Case Study: AquaRocket, a Water Rocket Simulator for Every Classroom
 
-Manish Raj Subedi · Robotics educator, Beyond Apogee · December 2026
+Manish Raj Subedi · Former-Robotics educator, Beyond Apogee · December 2026
 
 ## Summary
 
