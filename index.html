@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Water Rocket Simulator</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="/icon 192.png">
+</head><body>
+<header class="wn"><a class="br" href="#home">AquaRocket</a>
+<nav aria-label="Primary"><a href="#home">Home</a><a href="#simulator">Simulator</a><a href="#privacy">Privacy</a><a href="#accessibility">Accessibility</a><a href="#contact">Contact developer</a></nav>
+<button id="th" aria-pressed="false">Night mode</button></header>
+<section id="home" class="hs"><div><h1>Know your apogee before you pump.</h1>
+<p>A physics-based water rocket simulator: choked nozzle flow, adiabatic cooling, the 1976 standard atmosphere and RK4 integration, built around the 2.5 L bottle sold in Nepal.</p>
+<p>Default launch from Kathmandu: <b id="heroApo">–</b> m apogee with 0.9 L of water at 6 bar.</p>
+<a class="btn" href="#simulator">Open the simulator</a></div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 200 370"><path d="M92 320L100 368L108 320Z" fill="#9cd0ff"/><path d="M68 250L36 300V325L68 290ZM132 250L164 300V325L132 290Z" fill="#2b3f7a" stroke="#26323a"/><path d="M100 10Q130 50 130 90H70Q70 50 100 10Z" fill="#f0a537" stroke="#26323a"/><path d="M68 90H132V250Q132 275 108 290V320H92V290Q68 275 68 250Z" fill="#cde8f2" stroke="#26323a"/><path d="M68 205H132V250Q132 275 108 290V320H92V290Q68 275 68 250Z" fill="#2878dc" opacity=".75"/><rect x="68" y="120" width="64" height="50" fill="#c8102e"/></svg></div></section>
+
+<section id="simulator" class="simsec"><div class="sn"><b>Water Rocket Simulator</b><span>RK4 · US Standard Atmosphere 1976 · choked/subsonic nozzle · 2D with wind</span><button id="pre">Load Nepal 2.5 L bottle</button></div>
+<main>
+<aside id="inp"></aside>
+<section class="mid">
+<div class="cvw" id="cw"><canvas id="cv" role="img" aria-label="Rocket flight animation. The same data is shown as numbers in the telemetry row below and in the results panel."></canvas></div>
+<div class="ctr">
+<div class="row"><button id="go">Launch</button><button id="pa">Pause</button><button id="rs">Reset</button><button id="xc">Export CSV</button><button id="xj">Export JSON</button><span id="xs" role="status"></span>
+<label>Speed <select id="sp"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+<input id="sc" type="range" min="0" max="1000" value="0" aria-label="Flight time"></div>
+<div class="tel" id="tel"></div>
+</div></section>
+<aside class="out" id="out"></aside>
+</main></section>
+<section id="privacy" class="sec"><h2>Privacy policy</h2><p>Last updated 5 December 2026.</p>
+<ul><li><b>Your inputs stay on your device.</b> Every simulation runs in your browser. Nothing you enter is sent to a server by this page.</li>
+<li><b>No tracking.</b> The page has no accounts, cookies, analytics or advertising.</li>
+<li><b>Stored locally.</b> Only your theme and accessibility choices are saved in your browser (local storage). Reset them in Accessibility, or clear site data in your browser.</li>
+<li><b>Exports.</b> CSV and JSON files are generated on your device and handed to your browser to save.</li>
+<li><b>Contact.</b> The email adress is for you to contact the developer. This page never sends messages itself.</li>
+<li><b>Hosting.</b> The page is served independently so you dont need to worry about third-party tracking.</li></ul></section>
+<section id="accessibility" class="sec"><h2>Accessibility</h2>
+<p>These settings apply to the whole page and are remembered on this device.</p>
+<div class="set"><label>Colour mode <select id="a_th"><option value="">Follow device</option><option value="light">Day</option><option value="dark">Night</option></select></label>
+<label>Text size <select id="a_fs"><option value="1">100%</option><option value="1.15">115%</option><option value="1.3">130%</option><option value="1.5">150%</option></select></label>
+<label>High contrast <input type="checkbox" id="a_hc"></label><label>Reduce motion <input type="checkbox" id="a_rm"></label>
+<label>Readable font and spacing <input type="checkbox" id="a_rf"></label><label>Underline links <input type="checkbox" id="a_ul"></label>
+<label>Larger tap targets <input type="checkbox" id="a_big"></label><button id="a_rs">Reset accessibility settings</button></div>
+<h3>Statement</h3><p>All controls work with a keyboard, inputs have visible labels, and focus is outlined. The flight animation is a canvas, so its numbers are repeated as text in the telemetry row and results panel. Known gaps: the results chart has no text description, and the flight animation is not narrated. Tell the developer below if something blocks you.</p></section>
+<section id="contact" class="sec"><h2>Contact developer</h2><p>Report a bug, ask about the physics or suggest a feature: <a id="em" href="#contact"></a></p>
+</section>
+<footer class="ft"><span>© 2026 AquaRocket. Results are estimates: always launch with eye protection, a clear area and a pressure rating below your bottle limit.</span><a class="btn" href="#home">Back to top</a></footer>
+<script src="index.js"></script>
+</body></html>
