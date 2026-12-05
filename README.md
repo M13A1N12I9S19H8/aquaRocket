@@ -125,4 +125,4 @@ Manish Raj Subedi: subedimanishraj@gmail.com
 
 ## License
 
-Choose a license and add a `LICENSE` file. MIT is a common choice for a project like this.
+Apache 2.0
